@@ -1,0 +1,8 @@
+A. in your own words, explain how filter is used in getActiveStudents.
+Ans = So the filter work to check the bolean of isActive in the array
+
+B. In your own words, explain how reduce is used in calculateAverageGrade.
+Ans = the reduce function is used to collect the sum of grade to calculate all
+      all of the point and recive to total
+
+C
